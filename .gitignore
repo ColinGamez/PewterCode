@@ -1,0 +1,8 @@
+# This repository publishes the built product, not the source tree.
+# Everything except the files below is local-only and must never be committed.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/NOTICE.md
+!/logo.png
